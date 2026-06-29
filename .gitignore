@@ -1,0 +1,6 @@
+target/ 
+.mvn/ 
+.mvn/ 
+*.jar 
+application-local.properties 
+.env 
